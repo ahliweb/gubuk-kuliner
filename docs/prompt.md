@@ -2,14 +2,14 @@
 
 ## Ringkasan Singkat
 
-Website landing page **Gubuk Kuliner** berbasis **Astro v6.3.7 + Tailwind CSS v4 + Vanilla JS minimal**. Fokusnya adalah konversi pesanan via WhatsApp, dengan menu utama **Nasi Telur Dadar Sambal Cumi/Teri** dan **Tahu Tek-Tek**, harga mulai **Rp15.000+**, buka sampai **21.00 WIB**, serta layanan **makan di tempat, drive-thru, dan pesan via WA dengan DP**.
+Website landing page **Gubuk Kuliner** berbasis **Astro v7.5.2 + Tailwind CSS v4 + Vanilla JS minimal**. Fokusnya adalah konversi pesanan via WhatsApp, dengan menu utama **Nasi Telur Dadar Sambal Cumi/Teri** dan **Tahu Tek-Tek**, harga mulai **Rp15.000+**, buka sampai **21.00 WIB**, serta layanan **makan di tempat, drive-thru, dan pesan via WA dengan DP**.
 
 | Item | Detail |
 |---|---|
 | Nama Website | Gubuk Kuliner |
 | URL | `https://gubuk-kuliner.pages.dev` |
 | Jenis | Landing page kuliner / warung makan |
-| Framework | Astro v6.3.7 |
+| Framework | Astro v7.5.2 |
 | Styling | Tailwind CSS v4 (via `@tailwindcss/vite`) |
 | Interaksi | Vanilla JS minimal (mobile menu, header scroll, scrollspy) |
 | Bahasa | Indonesia |

@@ -1,6 +1,6 @@
 # Skill: Landing Page UMKM Template (Gubuk Kuliner)
 
-> Template landing page UMKM berbasis **Astro v6 + Tailwind CSS v4 + Vanilla JS minimal**.
+> Template landing page UMKM berbasis **Astro v7 + Tailwind CSS v4 + Vanilla JS minimal**.
 
 ## Kapan Dipakai
 - Membuat landing page UMKM, warung, atau restoran.
@@ -10,7 +10,7 @@
 ## Arsitektur Template
 
 ```
-Astro v6 (static)
+Astro v7 (static)
 ├── Data layer: src/data/site.ts, src/data/nutrition.ts
 ├── UI layer: BaseLayout, Header, Hero, MenuCard, NutritionFacts, OrderSteps, Gallery, FAQ, Footer, WhatsAppButton
 └── Interaksi: src/scripts/main.js
