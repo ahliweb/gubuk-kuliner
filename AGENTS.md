@@ -6,7 +6,7 @@
 
 | Layer | Teknologi | Alasan |
 |-------|-----------|--------|
-| Framework | **Astro v6** | Static-first, zero JS by default, mudah dipahami AI |
+| Framework | **Astro v7** | Static-first, zero JS by default, mudah dipahami AI |
 | Styling | **Tailwind CSS v4** | Utility-first, konsisten, CSS-native config (`@theme`) |
 | Interaksi | **Vanilla JS** (~100 baris) | Tanpa framework, mudah di-maintain, ringan |
 | Data | **TypeScript** (`site.ts`, `nutrition.ts`) | Single source of truth, typed, mudah diedit |

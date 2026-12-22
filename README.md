@@ -1,6 +1,6 @@
 # Gubuk Kuliner Landing Page
 
-Landing page static-first untuk warung makan **Gubuk Kuliner** di Jl. Ahmad Wongso, Kel. Madurejo. Dibuat dengan **Astro v6.3.7**, **Tailwind CSS v4**, dan **Vanilla JS minimal**.
+Landing page static-first untuk warung makan **Gubuk Kuliner** di Jl. Ahmad Wongso, Kel. Madurejo. Dibuat dengan **Astro v7.5.2**, **Tailwind CSS v4**, dan **Vanilla JS minimal**.
 
 ## Ringkasan
 - Fokus utama: konversi pesanan via WhatsApp.
